@@ -1,0 +1,16 @@
+From,To,DistanceKm
+Mumbai,Pune,148
+Mumbai,Surat,281
+Pune,Nashik,210
+Nashik,Mumbai,167
+Surat,Vadodara,154
+Vadodara,Ahmedabad,111
+Ahmedabad,Rajkot,214
+Rajkot,Surat,394
+Pune,Kolhapur,233
+Kolhapur,Goa,223
+Goa,Mumbai,585
+Mumbai,Nagpur,832
+Nagpur,Bhopal,357
+Bhopal,Indore,194
+Indore,Ahmedabad,398
